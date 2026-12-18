@@ -10,8 +10,7 @@ HOST=https://www.iana.org/time-zones
 dh_testdir debian/changelog || die "You are not in the source package's root directory."
 
 debdbversion=$(head -n1 debian/changelog  | sed 's/^.*+\([0-9a-z]*\)).*$/\1/')
-updbversion=$(wget -q -O- ${HOST}/ | grep tzdata | perl -pe 's/.+".+tzdata(.+)\.tar.gz".+/$1/')
-dttzversion=$(awk '/version =/ {print $3;}' dist.ini)
+updbversion=$(wget -q -O- ${HOST}/ | wget -q -O- https://www.iana.org/time-zones/ | grep /time-zones/releases/ | perl -pe 's{.*/time-zones/releases/(.+)">}{$1}')
 
 if [ "$debdbversion" != "$updbversion" ] ; then
     echo "Debian dbversion $debdbversion != upstream dbversion $updbversion."
