@@ -4,7 +4,7 @@ Upstream-Contact: Dave Rolsky <autarch@urth.org>
 Source: https://metacpan.org/release/DateTime-TimeZone
 
 Files: *
-Copyright: 2021, David Rolsky <autarch@urth.org>
+Copyright: 2025, David Rolsky <autarch@urth.org>
 License: Artistic or GPL-1+
 
 Files: debian/*
@@ -12,7 +12,7 @@ Copyright: 2003-2008, Piotr Roszatycki <dexter@debian.org>
  2008, Damyan Ivanov <dmn@debian.org>
  2008, Krzysztof Krzyżaniak (eloy) <eloy@debian.org>
  2009-2011, Jonathan Yu <jawnsy@cpan.org>
- 2009-2021, gregor herrmann <gregoa@debian.org>
+ 2009-2025, gregor herrmann <gregoa@debian.org>
  2011, Nicholas Bamber <nicholas@periapt.co.uk>
 License: Artistic or GPL-1+
 

@@ -1,3 +1,88 @@
+2.65    2025-03-25
+
+- This release is based on version 2025b of the Olson database. This release includes contemporary
+  changes for Chile.
+
+
+2.64    2025-01-16
+
+- This release is based on version 2025a of the Olson database. This release includes contemporary
+  changes for Paraguay.
+
+
+2.63    2024-09-07
+
+- This release is based on version 2024b of the Olson database. This release does not include any
+  changes to current or future zones, only historical changes.
+
+
+2.62    2024-02-02
+
+- This release is based on version 2024a of the Olson database. This release
+  includes contemporary changes for Kazakhstan and Palestine.
+
+
+2.61    2023-12-30
+
+- This release is based on version 2023d of the Olson database. This release
+  includes contemporary changes for Antarctica, Greenland, and Palestine.
+
+
+2.60    2023-03-28
+
+- This release is based on version 2023c of the Olson database. The 2023c
+  release has the same zone data as 2023a, undoing the changes for Lebanon
+  from the past week.
+
+
+2.59    2023-03-23
+
+- This release is based on version 2023b of the Olson database. This release
+  includes contemporary changes for Lebanon.
+
+
+2.58    2023-03-22
+
+- This release is based on version 2023a of the Olson database. This release
+  includes contemporary changes for Egypt, Greenland, Morocco, and Palestine.
+
+
+2.57    2022-12-13
+
+- This release is based on version 2022g of the Olson database. This release
+  includes contemporary changes for Greenland and Mexico.
+
+
+2.56    2022-10-28
+
+- This release is based on version 2022f of the Olson database. This release
+  includes contemporary changes for Fiji and Mexico.
+
+
+2.55    2022-10-11
+
+- This release is based on version 2022e of the Olson database. This release
+  includes contemporary changes for Jordan and Syria.
+
+
+2.54    2022-09-24
+
+- This release is based on version 2022d of the Olson database. This release
+  includes contemporary changes for Palestine.
+
+
+2.53    2022-08-13
+
+- This release is based on version 2022b of the Olson database. This release
+  includes contemporary changes for Chile and Iran.
+
+
+2.52    2022-03-16
+
+- This release is based on version 2022a of the Olson database. This release
+  includes contemporary changes for Palestine.
+
+
 2.51    2021-10-21
 
 - This release is based on version 2021e of the Olson database. This release
